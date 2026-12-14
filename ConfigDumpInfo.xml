@@ -1,6 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
+		<Metadata name="Catalog.Номенклатура" id="2fb43e58-0354-45d5-b77e-579d02e9e029" configVersion="0ecf712676899f40b11e966470d865f800000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="35849a50-bea0-4e4d-b3f3-8bb1e8a3f892"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="79889ef2-afd5-463d-ae5b-aae2f0826bd2"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаСписка" id="ad556d81-95f2-42e9-abac-406415985cde" configVersion="9c3fb697450fb842bedc4ad183155acb00000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаСписка.Form" id="ad556d81-95f2-42e9-abac-406415985cde.0" configVersion="3c482d4d7ce00a4187a649057d5f8f8e00000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента" id="27f9e669-8329-4416-b387-531b7899dc0b" configVersion="91953c50c7c65344a0e82aa42989302100000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="27f9e669-8329-4416-b387-531b7899dc0b.0" configVersion="4edf0bada42d7247a57f24a5d743406500000000"/>
+		<Metadata name="Catalog.Номенклатура.ObjectModule" id="2fb43e58-0354-45d5-b77e-579d02e9e029.0" configVersion="97c23917f25d794daeef9f2970dbbe4e00000000"/>
 		<Metadata name="Configuration.СкладскойУчет" id="c374394d-9b4b-47e4-9ed1-3d6123be1124" configVersion="9ffbe9d5228b6c4087f9d8d0630d311500000000"/>
 		<Metadata name="Language.English" id="3bbfc45c-2b1e-4039-bd14-4ff5efc79eb6" configVersion="b0341b9a26622b47b2ff374b50284e4d00000000"/>
 		<Metadata name="Subsystem.Склад" id="d136cf6f-2394-4040-b907-3a9e07840d26" configVersion="ac9aa3aa8ef7f64d9e54b7643408ba2300000000"/>

@@ -251,6 +251,7 @@
 		<ChildObjects>
 			<Language>English</Language>
 			<Subsystem>Склад</Subsystem>
+			<Catalog>Номенклатура</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
