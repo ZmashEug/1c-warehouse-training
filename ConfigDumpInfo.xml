@@ -1,6 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиТоваров" id="edbb75e3-cd05-414b-8eeb-a12e4ec1c802" configVersion="0d63d1fc33bad74f925794c25a46d13a00000000">
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Resource.Количество" id="32592b7d-bf4e-4326-bfc3-29a71f24b1fd"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Номенклатура" id="46802b90-a67a-4f77-a28b-a72e20ad7b6a"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Склад" id="4c8870a0-ae83-4cf3-9e04-e96f15325691"/>
+		</Metadata>
 		<Metadata name="Catalog.Номенклатура" id="2fb43e58-0354-45d5-b77e-579d02e9e029" configVersion="0ecf712676899f40b11e966470d865f800000000">
 			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="35849a50-bea0-4e4d-b3f3-8bb1e8a3f892"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="79889ef2-afd5-463d-ae5b-aae2f0826bd2"/>

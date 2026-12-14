@@ -253,6 +253,7 @@
 			<Subsystem>Склад</Subsystem>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>Склады</Catalog>
+			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
