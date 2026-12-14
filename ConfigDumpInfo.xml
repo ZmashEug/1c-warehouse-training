@@ -10,6 +10,13 @@
 		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента" id="27f9e669-8329-4416-b387-531b7899dc0b" configVersion="91953c50c7c65344a0e82aa42989302100000000"/>
 		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="27f9e669-8329-4416-b387-531b7899dc0b.0" configVersion="4edf0bada42d7247a57f24a5d743406500000000"/>
 		<Metadata name="Catalog.Номенклатура.ObjectModule" id="2fb43e58-0354-45d5-b77e-579d02e9e029.0" configVersion="97c23917f25d794daeef9f2970dbbe4e00000000"/>
+		<Metadata name="Catalog.Склады" id="5b10f431-852b-4db0-8ac2-a4cece51e901" configVersion="0db6d464af75c3459b889bddafc6707b00000000">
+			<Metadata name="Catalog.Склады.Attribute.Адрес" id="eef28951-0895-4dbf-a319-c7d5e818cc2d"/>
+		</Metadata>
+		<Metadata name="Catalog.Склады.Form.ФормаСписка" id="b1d5053f-fb54-4278-895c-1f3f302e5370" configVersion="5a34b3df1fc41a47abc5ecba50bb846300000000"/>
+		<Metadata name="Catalog.Склады.Form.ФормаСписка.Form" id="b1d5053f-fb54-4278-895c-1f3f302e5370.0" configVersion="bd2b7c4ebb246a45a03718a04875d92800000000"/>
+		<Metadata name="Catalog.Склады.Form.ФормаЭлемента" id="3f06cc4c-3c2b-4068-bafd-941ae3c83312" configVersion="53ad2090011ea14a83d313e7ae66f85a00000000"/>
+		<Metadata name="Catalog.Склады.Form.ФормаЭлемента.Form" id="3f06cc4c-3c2b-4068-bafd-941ae3c83312.0" configVersion="9864fd7d30e55d4592ce82740b06ba5800000000"/>
 		<Metadata name="Configuration.СкладскойУчет" id="c374394d-9b4b-47e4-9ed1-3d6123be1124" configVersion="9ffbe9d5228b6c4087f9d8d0630d311500000000"/>
 		<Metadata name="Language.English" id="3bbfc45c-2b1e-4039-bd14-4ff5efc79eb6" configVersion="b0341b9a26622b47b2ff374b50284e4d00000000"/>
 		<Metadata name="Subsystem.Склад" id="d136cf6f-2394-4040-b907-3a9e07840d26" configVersion="ac9aa3aa8ef7f64d9e54b7643408ba2300000000"/>

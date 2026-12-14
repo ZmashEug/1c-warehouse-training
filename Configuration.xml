@@ -252,6 +252,7 @@
 			<Language>English</Language>
 			<Subsystem>Склад</Subsystem>
 			<Catalog>Номенклатура</Catalog>
+			<Catalog>Склады</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
