@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Configuration.СкладскойУчет" id="c374394d-9b4b-47e4-9ed1-3d6123be1124" configVersion="9ffbe9d5228b6c4087f9d8d0630d311500000000"/>
+		<Metadata name="Language.English" id="3bbfc45c-2b1e-4039-bd14-4ff5efc79eb6" configVersion="b0341b9a26622b47b2ff374b50284e4d00000000"/>
+		<Metadata name="Subsystem.Склад" id="d136cf6f-2394-4040-b907-3a9e07840d26" configVersion="ac9aa3aa8ef7f64d9e54b7643408ba2300000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
