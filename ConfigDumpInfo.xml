@@ -48,6 +48,9 @@
 		<Metadata name="Document.РеализацияТоваров.Form.ФормаСписка.Form" id="063a3efd-5acf-465d-a56a-60ce2626d618.0" configVersion="4a0d25135a33db4e86c6ccbeb5713f4000000000"/>
 		<Metadata name="Document.РеализацияТоваров.ObjectModule" id="35c3428f-bee6-47c0-b723-ee5ef964927e.0" configVersion="f62f1e9efb110a469a8cb6562727200f00000000"/>
 		<Metadata name="Language.English" id="3bbfc45c-2b1e-4039-bd14-4ff5efc79eb6" configVersion="b0341b9a26622b47b2ff374b50284e4d00000000"/>
+		<Metadata name="Report.ОстаткиТоваров" id="745a2066-eaf1-4e6f-9e1e-9596a43a6ac2" configVersion="d4aadf2524dc724f905c89b9e547288900000000"/>
+		<Metadata name="Report.ОстаткиТоваров.Template.ОсновнаяСхемаКомпоновкиДанных" id="f8ef660a-d7ed-49cd-a5af-bc888ec9df3b" configVersion="cff6d23181fb264a87c8192acddd400600000000"/>
+		<Metadata name="Report.ОстаткиТоваров.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f8ef660a-d7ed-49cd-a5af-bc888ec9df3b.0" configVersion="69ca6c451e87834fb7c0726a3163cffc00000000"/>
 		<Metadata name="Subsystem.Склад" id="d136cf6f-2394-4040-b907-3a9e07840d26" configVersion="ac9aa3aa8ef7f64d9e54b7643408ba2300000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
