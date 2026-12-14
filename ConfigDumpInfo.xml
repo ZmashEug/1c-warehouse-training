@@ -23,6 +23,17 @@
 		<Metadata name="Catalog.Склады.Form.ФормаЭлемента" id="3f06cc4c-3c2b-4068-bafd-941ae3c83312" configVersion="53ad2090011ea14a83d313e7ae66f85a00000000"/>
 		<Metadata name="Catalog.Склады.Form.ФормаЭлемента.Form" id="3f06cc4c-3c2b-4068-bafd-941ae3c83312.0" configVersion="9864fd7d30e55d4592ce82740b06ba5800000000"/>
 		<Metadata name="Configuration.СкладскойУчет" id="c374394d-9b4b-47e4-9ed1-3d6123be1124" configVersion="9ffbe9d5228b6c4087f9d8d0630d311500000000"/>
+		<Metadata name="Document.ПоступлениеТоваров" id="1e08558f-636e-48a8-9cc9-54ee164b275e" configVersion="1602a05232d649489399694bac4b8c4500000000">
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.Склад" id="3d712cbb-2f15-4c82-8f89-3044b13aa183"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Номенклатура" id="569cbe18-d370-49c4-bd00-9df2934e3652"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Количество" id="65a8b331-b533-43f7-b6e3-2991c787aaaa"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары" id="f74b969e-4508-45b0-9f0c-6366247cd849"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="a9d63a3f-49bf-4d1c-926b-a1411934b807" configVersion="24d0cedd46307749bf402fa282b713fc00000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="a9d63a3f-49bf-4d1c-926b-a1411934b807.0" configVersion="bd464247d7700549a9ed5a10692e329700000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаСписка" id="74451bd8-f354-4e08-9307-8c6941befe98" configVersion="4fc1ce322a86f7448ee26bfc8a6cafab00000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаСписка.Form" id="74451bd8-f354-4e08-9307-8c6941befe98.0" configVersion="802dc65d6b7ae546981f07d67f586e4400000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.ObjectModule" id="1e08558f-636e-48a8-9cc9-54ee164b275e.0" configVersion="1accd80ae3ee2c42aa7c6a6d6b69890d00000000"/>
 		<Metadata name="Language.English" id="3bbfc45c-2b1e-4039-bd14-4ff5efc79eb6" configVersion="b0341b9a26622b47b2ff374b50284e4d00000000"/>
 		<Metadata name="Subsystem.Склад" id="d136cf6f-2394-4040-b907-3a9e07840d26" configVersion="ac9aa3aa8ef7f64d9e54b7643408ba2300000000"/>
 	</ConfigVersions>
